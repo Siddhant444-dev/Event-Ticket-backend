@@ -70,4 +70,4 @@ Latest local run: `.\mvnw.cmd test` — **22 tests passed, 0 failures, 0 errors*
 
 ## My AI Usage
 
-I used GitHub Copilot during this session to help implement the backend controllers and services, draft business-rule and API tests, and diagnose test failures. I used the test results to guide fixes and reviewed the resulting behavior against the booking, authorization, and persistence requirements. AI accelerated scaffolding and iteration; verifying the generated changes with tests and checking the business rules remained part of the development workflow.
+I used GitHub Copilot during this session to help  write API tests, and diagnose test failures. I used the test results to guide fixes and reviewed the resulting behavior against the booking, authorization, and persistence requirements. AI accelerated scaffolding and iteration; verifying the generated changes with tests and checking the business rules remained part of the development workflow.
